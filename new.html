@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>task1</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: grid;
+      grid-template-areas:
+        "header"
+        "nav"
+        "main"
+        "footer";
+      grid-template-rows: auto auto 1fr auto;
+      min-height: 100vh;
+      gap: 10px;
+      padding: 10px;
+      background: #f5f5f5;
+    }
+    
+
+    header {
+      grid-area: header;
+      background: #e0e0e0;
+      text-align: center;
+      padding: 40px;
+     
+    }
+
+    nav {
+      grid-area: nav;
+      background: #e0e0e0;
+      text-align: center;
+      padding: 15px;
+      
+    }
+
+    main {
+      grid-area: main;
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 10px;
+    }
+
+    aside {
+      background: #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+      min-height: 200px;
+    }
+
+    section {
+      background: #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+     
+      min-height: 200px;
+    }
+
+    footer {
+      grid-area: footer;
+      background: #e0e0e0;
+      text-align: center;
+      padding: 15px;
+      
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+     Header
+  </header>
+
+  <nav>
+    <p>Navigation Menu</p>
+  </nav>
+
+  <main>
+    <aside>
+      <p>Content </p>
+    </aside>
+
+    <section>
+      <p>Main Content</p>
+    </section>
+
+    <aside>
+      <p>Content </p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Footer</p>
+  </footer>
+
+</body>
+</html>
